@@ -7,7 +7,14 @@
     <link rel="stylesheet" href="main.css">
     <script src="https://unpkg.com/feather-icons"></script>
 
-    <style>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link 
+    rel="stylesheet" href="https//fonts.googleaps.com/css2?family=Mullish:wght@200;300;400;500;600;700;800;900&display="/>
+
+   <style>
+ 
         .companiesList{
             animation: 9s infinite linear moveCompany;
         }
@@ -18,6 +25,10 @@
             100%{
                 top:-50%;
             }
+        }
+        .ctaSection{
+            background-size: 100% 100%
+            
         }
     </style>
     
@@ -1209,16 +1220,16 @@
                 <div class="max-w-[400px] ">
 
                 <img src="./images/quotes.svg" alt=""
-                width="35px"
-                height="35px"
-                class="-mb-2">
+                width="28px"
+                height="28px"
+                class="-mb-[2]">
                 <p class="font-mullish text-3xl font-extralight">
                 Readymade Closed Wallet <br>Solution For Quick Refunds </p>
                 <a href="#" class="text-grayText  italic underline">Learn More</a>
                 <h3 class="font-mullish font-bold ">Lorem Ipsum</h3>
                 <p class="font-mullish font-medium">CEO, XYZ Engineering company</p>
                 <img src="./images/fake-company-logo.png" 
-                class="w-[70px] h-[40px]" alt="">
+                class="w-[55px] h-[40px]" alt="">
 
                 </div>
                 
@@ -1245,14 +1256,65 @@
                  <!-- 6th dot -->
                  <div class="h-[10px] w-[10px] bg-gray-300 rounded-full " >
                 </div>
-               
-
             </div> 
         </div> 
         
         
     </section>
+    
+    
+    <!-- SignUp Section (cta sec.)-->
+    <section class="bg-[url(/images/CTABg.svg)] w-full h-full bg-no-repeat bg-cover relative ctaSection">
+        <!-- main content  -->
+        <div class="w-11/12 max-w-[960px] mx-auto relative flex items-center justify-evenly space-x-15  p-16">
+            <!-- left part -->
+            <div  class="flex flex-col gap-2 max-w-[600px] mt-4">
+                <h2 class="font-mullish font-bold text-white">Supercharge your business with Razorpay</h2>
+                <div class="w-6 h-1 bg-greenLight "></div>
+                <p class="font-mullish  text-white">Sign up now to experience the future of payments and offer <br>your customers the best checkout experience.</p>
+               
+                <ul class="flex flex-wrap gap-x-6  gap-y-2 text-white">
+                    <li class="font-mullish text-white flex">
+                        <i data-feather="check" class="text-greenLight"></i>
+                        <span>Quick Onboarding</span>
+                    </li>
+                    <li class="font-mullish text-white flex">
+                        <i  data-feather="check" class="text-greenLight"></i>
+                        <span>Access to entire product suite</span>
+                    </li>
+                    <li class="font-mullish text-white flex">
+                        <i  data-feather="check" class="text-greenLight"></i>
+                        <span>Api access</span>
+                    </li>
+                    <li class="font-mullish text-white flex">
+                        <i  data-feather="check" class="text-greenLight"></i>
+                        <span>24*7 support</span>
+                    </li>
+                </ul>
+                
+                <button class="min-w-[32px] font-mullish text-sm font-bold bg-white text-lightBlue300 border flex
+                 rounded-sm items-center hover:text-lightBlue500 transition-all duration-200 py-2 px-4 place-self-start">
+                 Sign Up
+                <svg
+                viewBox="0 0 24 24"
+                focusable="false"
+                class="w-[14px] h-[14px] ml-3"
+                >
+                <path
+                    fill="currentColor"
+                    d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z">
+                </path>
+                </svg>
+                </button>
 
+            </div>
+            <!-- right part -->
+            <div>
+                <img src="images/ctaImg.svg" alt=""
+                class="w-[150px] h-[180px] pb-2">
+            </div>
+        </div>
+    </section>
 <script>
     feather.replace()
 </script>
